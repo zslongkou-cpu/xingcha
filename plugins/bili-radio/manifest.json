@@ -1,10 +1,10 @@
 {
   "id": "bili-radio",
   "name": "电台",
-  "version": 10,
-  "versionName": "1.4.3",
+  "version": 11,
+  "versionName": "1.4.4",
   "entry": "index.html",
-  "sha256": "8c4e454164e26c46a4c36fb57ef5b1930cfb9900ba926f3e7e15a603dcc543ea",
-  "size": 43533,
+  "sha256": "08bcdf1c0220835746b1c7a9f58a7ea9437d79556950323163744912741fb4ba",
+  "size": 43188,
   "minHostVersion": 0
 }
