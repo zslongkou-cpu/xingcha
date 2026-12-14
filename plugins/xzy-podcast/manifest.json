@@ -1,10 +1,10 @@
 {
   "id": "xzy-podcast",
   "name": "播客",
-  "version": 4,
-  "versionName": "1.2.0",
+  "version": 5,
+  "versionName": "1.2.1",
   "entry": "index.html",
-  "sha256": "52241ac30bacdafc4aff9468abf85471d96c29fda74e9499da913e1112cd0493",
-  "size": 567450,
+  "sha256": "f46d9c1c9bc7c55595d4dee3cdbba84142253394a1a330b248bb449a1ce9b244",
+  "size": 567657,
   "minHostVersion": 0
 }
