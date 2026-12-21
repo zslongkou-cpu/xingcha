@@ -1,0 +1,10 @@
+{
+  "id": "a4_calendar_cover",
+  "name": "A4台历·头图版",
+  "version": 1,
+  "versionName": "1.0.0",
+  "entry": "index.html",
+  "sha256": "f5a082873559cf9a68653fbe296e3aa89895afd6a0e86cf81ddea887286a5485",
+  "size": 10589,
+  "minHostVersion": 0
+}
