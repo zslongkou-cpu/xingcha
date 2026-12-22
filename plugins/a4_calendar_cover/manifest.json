@@ -1,10 +1,10 @@
 {
   "id": "a4_calendar_cover",
   "name": "A4台历",
-  "version": 3,
-  "versionName": "1.2.0",
+  "version": 4,
+  "versionName": "1.3.0",
   "entry": "index.html",
-  "sha256": "ab8f4059687d149bae2562ad19e7b0320264328622e1cdb18d912ec72627c668",
-  "size": 11816,
+  "sha256": "317d940b935b00ca857c90b06c14c9d10bae2ae72e3c3edf2af9ed75d2774017",
+  "size": 12100,
   "minHostVersion": 0
 }
